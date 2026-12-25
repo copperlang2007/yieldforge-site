@@ -3,192 +3,174 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>YieldForge — Systems That Generate Income</title>
-  <meta name="description" content="YieldForge builds proven digital income systems. Digital products, AI automation, and compounding revenue engines designed for creators and operators.">
+  <title>YieldForge — Forge Value. Grow Yield.</title>
+  <meta name="description" content="Autonomous AI systems that compound your income. Schedule a conversation to design your revenue engine.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = {
       theme: {
         extend: {
           colors: {
-            forest: '#0F3D32',
-            'forest-dark': '#0A2A22',
-            gold: '#C9A84C',
-            'gold-light': '#E8D5A3',
-            cream: '#F9F6F0',
-            charcoal: '#1C2521'
+            forest: '#0F3D2E',
+            forestDark: '#0A2F23',
+            gold: '#D4AF37',
+            goldLight: '#E8C547',
+            cream: '#F8F4E9',
+            ink: '#1A1A1A'
           },
           fontFamily: {
-            heading: ['Fraunces', 'serif'],
+            heading: ['Playfair Display', 'serif'],
             body: ['Inter', 'sans-serif']
-          },
-          borderRadius: {
-            card: '22px'
           }
         }
       }
     }
   </script>
   <style>
-    :root {
-      --forest: #0F3D32;
-      --gold: #C9A84C;
-      --cream: #F9F6F0;
-    }
-    body { font-family: 'Inter', sans-serif; background: #F9F6F0; color: #1C2521; }
-    .btn-gold { background: #C9A84C; color: #0F3D32; font-weight: 600; }
-    .btn-gold:hover { background: #B8963D; }
-    .btn-ghost { border: 1.5px solid #C9A84C; color: #C9A84C; }
-    .btn-ghost:hover { background: rgba(201,168,76,0.1); }
+    body { background-color: #F8F4E9; color: #1A1A1A; }
+    .gold-cta { background: linear-gradient(135deg, #D4AF37, #E8C547); }
+    .gold-cta:hover { background: linear-gradient(135deg, #C9A227, #D4AF37); }
     .card { border-radius: 22px; }
   </style>
 </head>
-<body class="antialiased">
+<body class="font-body antialiased">
   <!-- Sticky Header -->
-  <header class="sticky top-0 z-50 bg-cream/95 backdrop-blur-md border-b border-forest/10">
+  <header class="sticky top-0 z-50 bg-cream/90 backdrop-blur-md border-b border-forest/10">
     <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
-      <a href="/" class="flex items-center gap-3">
+      <div class="flex items-center gap-3">
         <img src="/images/logo.jpg" alt="YieldForge" class="h-10 w-auto">
-        <span class="font-heading text-xl font-bold text-forest tracking-tight">YieldForge</span>
-      </a>
-      <nav class="hidden md:flex items-center gap-8 text-sm font-medium">
-        <a href="/systems.html" class="hover:text-gold transition">Systems</a>
-        <a href="/products.html" class="hover:text-gold transition">Products</a>
-        <a href="/about.html" class="hover:text-gold transition">About</a>
-        <a href="/contact.html" class="hover:text-gold transition">Contact</a>
+        <span class="font-heading text-xl font-semibold text-forest">YieldForge</span>
+      </div>
+      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-forest">
+        <a href="#systems" class="hover:text-gold transition">Systems</a>
+        <a href="#agents" class="hover:text-gold transition">Agents</a>
+        <a href="#about" class="hover:text-gold transition">About</a>
+        <a href="#contact" class="hover:text-gold transition">Contact</a>
       </nav>
-      <a href="/contact.html" class="btn-gold px-5 py-2.5 rounded-full text-sm">Start Building</a>
+      <a href="#contact" class="gold-cta text-forestDark font-semibold px-5 py-2.5 rounded-full text-sm shadow-md hover:shadow-lg transition">Schedule a Conversation</a>
     </div>
   </header>
 
   <!-- Hero Split -->
-  <section class="bg-forest text-cream min-h-[85vh] flex items-center">
-    <div class="max-w-7xl mx-auto px-6 py-16 grid md:grid-cols-2 gap-12 items-center">
+  <section class="relative min-h-[90vh] flex items-center bg-forest text-cream overflow-hidden">
+    <div class="absolute inset-0 opacity-20">
+      <img src="/images/texture.jpg" alt="" class="w-full h-full object-cover">
+    </div>
+    <div class="relative max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center py-20">
       <div>
-        <p class="text-gold-light text-sm font-medium tracking-widest uppercase mb-4">Income Systems</p>
-        <h1 class="font-heading text-5xl md:text-6xl leading-[1.05] font-medium mb-6">Build income that compounds while you sleep.</h1>
-        <p class="text-lg text-cream/80 mb-8 max-w-md">Proven digital product systems, AI automation, and revenue engines designed for operators who want ownership—not another gig.</p>
+        <p class="text-gold tracking-widest text-sm font-medium mb-4">FORGE VALUE. GROW YIELD.</p>
+        <h1 class="font-heading text-5xl md:text-6xl leading-tight mb-6">Autonomous systems that compound your income.</h1>
+        <p class="text-lg text-cream/90 mb-8 max-w-md">We design, deploy, and operate AI revenue engines so you can focus on the decisions that matter. No dark patterns. No empty promises. Just durable yield.</p>
         <div class="flex flex-col sm:flex-row gap-4">
-          <a href="/contact.html" class="btn-gold px-8 py-4 rounded-full text-center font-semibold">Schedule a Conversation</a>
-          <a href="/systems.html" class="btn-ghost px-8 py-4 rounded-full text-center">Explore Systems</a>
+          <a href="#contact" class="gold-cta text-forestDark font-semibold px-8 py-4 rounded-full text-center shadow-lg">Schedule a Conversation</a>
+          <a href="#systems" class="border border-cream/40 text-cream px-8 py-4 rounded-full text-center hover:bg-cream/10 transition">Explore Systems</a>
         </div>
       </div>
       <div class="relative">
-        <img src="/images/hero.jpg" alt="YieldForge team collaborating on income systems" class="rounded-card shadow-2xl w-full object-cover aspect-[4/3]">
+        <img src="/images/hero.jpg" alt="YieldForge founder in modern office with AI growth visualizations" class="rounded-3xl shadow-2xl w-full object-cover h-[480px]">
+      </div>
+    </div>
+  </section>
+
+  <!-- Service Cards -->
+  <section id="systems" class="py-24 bg-cream">
+    <div class="max-w-7xl mx-auto px-6">
+      <h2 class="font-heading text-4xl text-forest text-center mb-4">Revenue Systems</h2>
+      <p class="text-center text-forest/70 mb-16 max-w-xl mx-auto">Purpose-built engines that turn expertise into compounding income streams.</p>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="card bg-white p-8 shadow-sm border border-forest/5 hover:shadow-md transition">
+          <div class="w-12 h-12 bg-gold/20 rounded-2xl flex items-center justify-center mb-6">
+            <svg class="w-6 h-6 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"/></svg>
+          </div>
+          <h3 class="font-heading text-2xl text-forest mb-3">Yield Engines</h3>
+          <p class="text-forest/80">Autonomous agents that identify, package, and sell your highest-value offerings while you sleep.</p>
+        </div>
+        <div class="card bg-white p-8 shadow-sm border border-forest/5 hover:shadow-md transition">
+          <div class="w-12 h-12 bg-gold/20 rounded-2xl flex items-center justify-center mb-6">
+            <svg class="w-6 h-6 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/></svg>
+          </div>
+          <h3 class="font-heading text-2xl text-forest mb-3">Compound Loops</h3>
+          <p class="text-forest/80">Feedback systems that continuously improve pricing, packaging, and outreach based on real outcomes.</p>
+        </div>
+        <div class="card bg-white p-8 shadow-sm border border-forest/5 hover:shadow-md transition">
+          <div class="w-12 h-12 bg-gold/20 rounded-2xl flex items-center justify-center mb-6">
+            <svg class="w-6 h-6 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"/></svg>
+          </div>
+          <h3 class="font-heading text-2xl text-forest mb-3">Agent Armies</h3>
+          <p class="text-forest/80">Specialized swarms for marketing, sales, support, and operations — governed, measured, and self-healing.</p>
+        </div>
       </div>
     </div>
   </section>
 
   <!-- Path Chooser -->
-  <section class="py-20 bg-cream">
-    <div class="max-w-7xl mx-auto px-6">
-      <h2 class="font-heading text-4xl text-forest text-center mb-4">Choose your path</h2>
-      <p class="text-center text-charcoal/70 mb-12 max-w-xl mx-auto">Every system is built for ownership and compounding returns. No rent-seeking. No platforms that own your customers.</p>
-      <div class="grid md:grid-cols-3 gap-6">
-        <div class="card bg-white p-8 border border-forest/10 hover:border-gold/40 transition">
-          <h3 class="font-heading text-2xl text-forest mb-3">Digital Products</h3>
-          <p class="text-charcoal/70 mb-6">Templates, courses, and assets that sell while you sleep. Build once, own forever.</p>
-          <a href="/systems.html#products" class="text-gold font-medium">Learn the system →</a>
+  <section class="py-24 bg-forest text-cream">
+    <div class="max-w-5xl mx-auto px-6 text-center">
+      <h2 class="font-heading text-4xl mb-6">Choose Your Path</h2>
+      <p class="text-cream/80 mb-12">Whether you are building your first income system or scaling an existing operation.</p>
+      <div class="grid md:grid-cols-2 gap-6">
+        <div class="bg-forestDark/50 p-8 rounded-3xl border border-gold/20">
+          <h3 class="font-heading text-2xl mb-3">Founder Path</h3>
+          <p class="mb-6 text-cream/80">Design and launch your first autonomous revenue engine in under 30 days.</p>
+          <a href="#contact" class="inline-block gold-cta text-forestDark font-semibold px-6 py-3 rounded-full">Start Conversation</a>
         </div>
-        <div class="card bg-white p-8 border border-forest/10 hover:border-gold/40 transition">
-          <h3 class="font-heading text-2xl text-forest mb-3">AI Automation</h3>
-          <p class="text-charcoal/70 mb-6">Service businesses that scale with AI. Deliver high-value outcomes without linear time.</p>
-          <a href="/systems.html#automation" class="text-gold font-medium">Learn the system →</a>
+        <div class="bg-forestDark/50 p-8 rounded-3xl border border-gold/20">
+          <h3 class="font-heading text-2xl mb-3">Operator Path</h3>
+          <p class="mb-6 text-cream/80">Integrate YieldForge agents into existing teams and compound what already works.</p>
+          <a href="#contact" class="inline-block border border-cream/40 px-6 py-3 rounded-full hover:bg-cream/10">Explore Integration</a>
         </div>
-        <div class="card bg-white p-8 border border-forest/10 hover:border-gold/40 transition">
-          <h3 class="font-heading text-2xl text-forest mb-3">Revenue Engines</h3>
-          <p class="text-charcoal/70 mb-6">Affiliate, content, and membership systems designed for long-term compounding.</p>
-          <a href="/systems.html#engines" class="text-gold font-medium">Learn the system →</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Dashboard Showcase -->
-  <section class="py-20 bg-white">
-    <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
-      <img src="/images/dashboard.jpg" alt="YieldForge income dashboard" class="rounded-card shadow-xl">
-      <div>
-        <h2 class="font-heading text-4xl text-forest mb-6">Clarity on every stream.</h2>
-        <p class="text-lg text-charcoal/70 mb-6">Track digital products, courses, coaching, and affiliate income in one place. Know exactly what’s working and double down.</p>
-        <ul class="space-y-3 text-charcoal/80">
-          <li class="flex items-start gap-3"><span class="text-gold mt-1">●</span> Real-time revenue by stream</li>
-          <li class="flex items-start gap-3"><span class="text-gold mt-1">●</span> Conversion and growth metrics</li>
-          <li class="flex items-start gap-3"><span class="text-gold mt-1">●</span> Automated reporting for your systems</li>
-        </ul>
       </div>
     </div>
   </section>
 
   <!-- Testimonials -->
-  <section class="py-20 bg-cream">
-    <div class="max-w-7xl mx-auto px-6">
-      <h2 class="font-heading text-4xl text-forest text-center mb-12">Operators building ownership</h2>
-      <div class="grid md:grid-cols-2 gap-8">
-        <div class="card bg-white p-8">
-          <p class="text-lg mb-6">“We launched three digital products in 90 days. The systems removed the guesswork and gave us clear ownership of the customer relationship.”</p>
-          <div class="flex items-center gap-4">
-            <div class="w-12 h-12 bg-forest/10 rounded-full"></div>
-            <div>
-              <p class="font-medium">Maya Chen</p>
-              <p class="text-sm text-charcoal/60">Digital product operator</p>
-            </div>
-          </div>
-        </div>
-        <div class="card bg-white p-8">
-          <p class="text-lg mb-6">“The AI automation system let us serve more clients without adding headcount. Revenue is now decoupled from our hours.”</p>
-          <div class="flex items-center gap-4">
-            <div class="w-12 h-12 bg-forest/10 rounded-full"></div>
-            <div>
-              <p class="font-medium">Jordan Ellis</p>
-              <p class="text-sm text-charcoal/60">Service business founder</p>
-            </div>
-          </div>
-        </div>
-      </div>
+  <section class="py-24 bg-cream">
+    <div class="max-w-4xl mx-auto px-6 text-center">
+      <h2 class="font-heading text-4xl text-forest mb-12">What Operators Say</h2>
+      <blockquote class="text-xl italic text-forest/90 mb-6">“We replaced three fragmented tools with one YieldForge system. The first month covered the engagement. Everything after that has been pure yield.”</blockquote>
+      <p class="text-forest/60">— Operations Lead, Professional Services Firm</p>
     </div>
   </section>
 
-  <!-- Footer CTA + Form -->
-  <footer class="bg-forest text-cream py-16">
-    <div class="max-w-7xl mx-auto px-6">
-      <div class="grid md:grid-cols-2 gap-12 items-start">
+  <!-- Contact / Footer Form -->
+  <footer id="contact" class="bg-forest text-cream py-20">
+    <div class="max-w-3xl mx-auto px-6">
+      <h2 class="font-heading text-4xl text-center mb-4">Schedule a Conversation</h2>
+      <p class="text-center text-cream/70 mb-10">Tell us about your current revenue motion. We will respond within one business day.</p>
+      <form id="contactForm" class="space-y-5">
         <div>
-          <h2 class="font-heading text-3xl mb-4">Ready to build ownership?</h2>
-          <p class="text-cream/70 mb-6">Schedule a conversation. We’ll map the right system for your skills and constraints. No pitch, no pressure.</p>
-          <p class="text-sm text-cream/50">Not a government site. Results vary based on execution, market, and effort. No guarantees of income.</p>
+          <label class="block text-sm mb-1">Name</label>
+          <input type="text" required class="w-full px-4 py-3 rounded-xl bg-forestDark border border-cream/20 text-cream focus:outline-none focus:border-gold" placeholder="Your name">
         </div>
-        <form class="space-y-4" id="lead-form">
-          <input type="text" name="name" required placeholder="Name" class="w-full px-4 py-3 rounded-card bg-white/10 border border-cream/20 text-cream placeholder:text-cream/40 focus:outline-none focus:border-gold">
-          <input type="email" name="email" required placeholder="Email" class="w-full px-4 py-3 rounded-card bg-white/10 border border-cream/20 text-cream placeholder:text-cream/40 focus:outline-none focus:border-gold">
-          <textarea name="message" required placeholder="What are you building?" rows="3" class="w-full px-4 py-3 rounded-card bg-white/10 border border-cream/20 text-cream placeholder:text-cream/40 focus:outline-none focus:border-gold"></textarea>
-          <button type="submit" class="btn-gold w-full py-3 rounded-full font-semibold">Schedule a Conversation</button>
-          <p id="form-success" class="hidden text-gold-light text-sm">Thank you. We’ll be in touch within one business day.</p>
-        </form>
-      </div>
-      <div class="mt-12 pt-8 border-t border-cream/10 flex flex-col md:flex-row justify-between items-center text-sm text-cream/50">
-        <p>© 2026 YieldForge. All rights reserved.</p>
-        <div class="flex gap-6 mt-4 md:mt-0">
-          <a href="/about.html" class="hover:text-gold">About</a>
-          <a href="/contact.html" class="hover:text-gold">Contact</a>
+        <div>
+          <label class="block text-sm mb-1">Email</label>
+          <input type="email" required class="w-full px-4 py-3 rounded-xl bg-forestDark border border-cream/20 text-cream focus:outline-none focus:border-gold" placeholder="you@company.com">
         </div>
+        <div>
+          <label class="block text-sm mb-1">What are you looking to forge?</label>
+          <textarea required rows="4" class="w-full px-4 py-3 rounded-xl bg-forestDark border border-cream/20 text-cream focus:outline-none focus:border-gold" placeholder="Brief description of your current income systems or goals"></textarea>
+        </div>
+        <button type="submit" class="w-full gold-cta text-forestDark font-semibold py-4 rounded-full text-lg">Request Conversation</button>
+      </form>
+      <p id="formMessage" class="mt-6 text-center hidden"></p>
+      <div class="mt-16 pt-8 border-t border-cream/10 text-center text-sm text-cream/50">
+        <p>YieldForge is not a government agency. Results vary. No guarantees of specific income or outcomes.</p>
+        <p class="mt-2">Hours: Mon–Fri 9am–5pm CT · Contact: hello@yieldforge.example</p>
       </div>
     </div>
   </footer>
 
   <script>
-    document.getElementById('lead-form').addEventListener('submit', function(e) {
+    document.getElementById('contactForm').addEventListener('submit', function(e) {
       e.preventDefault();
-      const form = e.target;
-      if (!form.checkValidity()) {
-        form.reportValidity();
-        return;
-      }
-      document.getElementById('form-success').classList.remove('hidden');
-      form.reset();
+      const msg = document.getElementById('formMessage');
+      msg.classList.remove('hidden');
+      msg.className = 'mt-6 text-center text-gold';
+      msg.textContent = 'Thank you. We will be in touch within one business day.';
+      this.reset();
     });
   </script>
 </body>
